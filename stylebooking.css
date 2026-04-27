@@ -1,0 +1,111 @@
+.booking {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh; 
+    padding: 20px;
+    background-color: #C2E2FA;
+}
+
+
+.booking-box {
+    background-color: #fff; 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 500px; 
+    text-align: center;
+}
+
+
+.booking-header header {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+
+.input-box {
+    margin-bottom: 20px;
+}
+
+.input-field {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box; 
+    transition: border-color 0.3s ease; 
+}
+
+.input-field:focus {
+    outline: none;
+    border-color: #007bff; 
+}
+
+
+.input-field[rows] {
+    resize: vertical; 
+    min-height: 80px;
+}
+
+
+.input-submit {
+    margin-top: 20px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745; 
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+    background-color: #218838; 
+}
+
+.input-submit p {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #666;
+}
+
+.input-submit a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.input-submit a:hover {
+    text-decoration: underline;
+}
+
+
+@media (max-width: 600px) {
+    .booking-box {
+        padding: 20px;
+        max-width: 90%;
+    }
+    
+    .booking-header header {
+        font-size: 20px;
+    }
+    
+    .input-field {
+        font-size: 14px;
+        padding: 10px;
+    }
+    
+    .submit-btn {
+        font-size: 14px;
+        padding: 10px;
+    }
+}
